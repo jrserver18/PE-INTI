@@ -1,0 +1,155 @@
+.footer {
+  background-color: #1a1a2e;
+  color: #e6e6e6;
+  font-family: 'Arial', sans-serif;
+  padding-top: 40px;
+  margin-top: 60px;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  justify-content: space-between;
+}
+
+.logo-section {
+  flex: 2;
+  min-width: 250px;
+}
+
+.logo-section h1 {
+  color: #e65a00;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.logo-section p {
+  color: #ccc;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.footer-message {
+  font-style: italic;
+  color: #e65a00;
+  font-size: 0.95rem;
+  margin: 15px 0;
+  line-height: 1.5;
+}
+
+.social-links {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.imggg {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+.imggg:hover {
+  transform: scale(1.1);
+  opacity: 0.9;
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 180px;
+}
+
+.footer-section h3 {
+  color: #e65a00;
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  position: relative;
+  padding-bottom: 8px;
+}
+
+.footer-section h3::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 40px;
+  height: 2px;
+  background-color: #e65a00;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 8px;
+}
+
+.footer-section a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+.footer-section a:hover {
+  color: #e65a00;
+}
+
+.contact-info li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+}
+
+.contact-label {
+  font-size: 1.1rem;
+  min-width: 24px;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+  border-top: 1px solid #333;
+  color: #aaa;
+  font-size: 0.9rem;
+  background-color: #161625;
+}
+
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .logo-section {
+    order: -1;
+  }
+
+  .social-links {
+    justify-content: center;
+  }
+
+  .footer-section ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+  }
+
+  .footer-section ul li {
+    margin: 5px;
+  }
+}
